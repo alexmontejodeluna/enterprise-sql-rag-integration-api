@@ -85,6 +85,21 @@ class DateTests(unittest.TestCase):
             choose(req, docs)
 
     @patch("evaluate.api")
+    def test_only_context_order_changes(self, api):
+        req = Request.from_row(load("cases.csv")[1])
+        docs = evidence(self.db, req, temporal=False)
+        api.return_value = {"model": MODEL, "done": True, "eval_count": 8,
+                            "message": {"content": '{"ref":"REVIEW"}'}}
+        choose(req, docs)
+        choose(req, docs, reverse_context=True)
+        a, b = [call.args[2] for call in api.call_args_list]
+        context = json.loads(a["messages"][1]["content"])
+        context["versiones"].reverse()
+        a["messages"][1]["content"] = json.dumps(context, ensure_ascii=False)
+        self.assertEqual(a, b)
+        self.assertEqual(a["format"]["properties"]["ref"]["enum"], [d.ref for d in docs]+[REVIEW])
+
+    @patch("evaluate.api")
     def test_no_model_on_empty_evidence(self, api):
         self.assertEqual(choose(Request("NORTE", "staff", "2026-02-01", "tren"), []), REVIEW)
         api.assert_not_called()

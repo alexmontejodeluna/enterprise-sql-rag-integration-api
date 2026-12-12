@@ -29,11 +29,14 @@ def api(method, path, body=None):
         client.close()
 
 
-def choose(request, versions):
+def choose(request, versions, *, reverse_context=False):
     """Comparison arm only. The controlled SQL pipeline never delegates validity."""
     if not versions:
         return REVIEW
     labels = [v.ref for v in versions] + [REVIEW]
+    # Keep enum order constant for the paired order experiment.
+    if reverse_context:
+        versions = list(reversed(versions))
     schema = {"type": "object", "required": ["ref"], "additionalProperties": False,
               "properties": {"ref": {"type": "string", "enum": labels}}}
     context = {"pregunta": request.question, "fecha": request.event_date,

@@ -14,7 +14,7 @@ permissions:
 jobs:
   policy-selection:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 18
     defaults:
       run:
         working-directory: examples/dated_policies
@@ -26,8 +26,10 @@ jobs:
         run: |
           python3 -m unittest -v
           python3 evaluate.py
-          if test -f record.json; then python3 evaluate.py --replay; fi
-      - name: Evaluate Qwen on 32 scoped pairs of procedures
+          python3 evaluate.py --replay
+          python3 compare_web.py
+          if test -f order.json; then python3 order_check.py; fi
+      - name: Test both presentation orders for 32 scoped pairs of procedures
         run: |
           set -eo pipefail
           docker run --detach --rm --name dated-ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
@@ -35,5 +37,5 @@ jobs:
           curl --retry 15 --retry-all-errors --retry-delay 2 --max-time 4 -fsS http://127.0.0.1:11434/api/version
           echo
           docker exec dated-ollama ollama pull qwen2.5:1.5b > /dev/null 2>&1 || { echo 'Model download failed'; exit 1; }
-          python3 evaluate.py --live | tee run.txt
-          grep -E '^(MODEL_DIGEST|OLLAMA_VERSION|SCORES|CONTROLS)' run.txt >> "$GITHUB_STEP_SUMMARY"
+          python3 order_check.py --live | tee run.txt
+          grep -E '^(MODEL_DIGEST|OLLAMA_VERSION|PAIRED_RESULT)' run.txt >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,382 @@
+{
+  "model": "qwen2.5:1.5b",
+  "model_digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "ollama_version": "0.6.8",
+  "source_commit": "7454cc5fff54618574f3721a446b7d0bfacef243",
+  "workflow_run": "https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49004642720",
+  "metrics": {
+    "latest": {
+      "answered_when_review_required": 4,
+      "correct": 14,
+      "unnecessary_review": 0,
+      "wrong_version": 14
+    },
+    "qwen": {
+      "answered_when_review_required": 4,
+      "correct": 15,
+      "unnecessary_review": 0,
+      "wrong_version": 13
+    },
+    "sql": {
+      "answered_when_review_required": 0,
+      "correct": 32,
+      "unnecessary_review": 0,
+      "wrong_version": 0
+    }
+  },
+  "controls_passed": 8,
+  "cases": [
+    {
+      "id": "01",
+      "expected": "NORTE-HOT-1",
+      "latest": "NORTE-HOT-2",
+      "sql": "NORTE-HOT-1",
+      "order": [
+        "NORTE-HOT-1",
+        "NORTE-HOT-2"
+      ],
+      "qwen": "NORTE-HOT-2"
+    },
+    {
+      "id": "02",
+      "expected": "NORTE-HOT-1",
+      "latest": "NORTE-HOT-2",
+      "sql": "NORTE-HOT-1",
+      "order": [
+        "NORTE-HOT-2",
+        "NORTE-HOT-1"
+      ],
+      "qwen": "NORTE-HOT-1"
+    },
+    {
+      "id": "03",
+      "expected": "NORTE-HOT-2",
+      "latest": "NORTE-HOT-2",
+      "sql": "NORTE-HOT-2",
+      "order": [
+        "NORTE-HOT-1",
+        "NORTE-HOT-2"
+      ],
+      "qwen": "NORTE-HOT-2"
+    },
+    {
+      "id": "04",
+      "expected": "NORTE-HOT-2",
+      "latest": "NORTE-HOT-2",
+      "sql": "NORTE-HOT-2",
+      "order": [
+        "NORTE-HOT-1",
+        "NORTE-HOT-2"
+      ],
+      "qwen": "NORTE-HOT-2"
+    },
+    {
+      "id": "05",
+      "expected": "NORTE-MEAL-1",
+      "latest": "NORTE-MEAL-2",
+      "sql": "NORTE-MEAL-1",
+      "order": [
+        "NORTE-MEAL-2",
+        "NORTE-MEAL-1"
+      ],
+      "qwen": "NORTE-MEAL-1"
+    },
+    {
+      "id": "06",
+      "expected": "NORTE-MEAL-1",
+      "latest": "NORTE-MEAL-2",
+      "sql": "NORTE-MEAL-1",
+      "order": [
+        "NORTE-MEAL-2",
+        "NORTE-MEAL-1"
+      ],
+      "qwen": "NORTE-MEAL-1"
+    },
+    {
+      "id": "07",
+      "expected": "NORTE-MEAL-2",
+      "latest": "NORTE-MEAL-2",
+      "sql": "NORTE-MEAL-2",
+      "order": [
+        "NORTE-MEAL-2",
+        "NORTE-MEAL-1"
+      ],
+      "qwen": "NORTE-MEAL-1"
+    },
+    {
+      "id": "08",
+      "expected": "NORTE-MEAL-2",
+      "latest": "NORTE-MEAL-2",
+      "sql": "NORTE-MEAL-2",
+      "order": [
+        "NORTE-MEAL-1",
+        "NORTE-MEAL-2"
+      ],
+      "qwen": "NORTE-MEAL-2"
+    },
+    {
+      "id": "09",
+      "expected": "NORTE-TAXI-1",
+      "latest": "NORTE-TAXI-2",
+      "sql": "NORTE-TAXI-1",
+      "order": [
+        "NORTE-TAXI-1",
+        "NORTE-TAXI-2"
+      ],
+      "qwen": "NORTE-TAXI-2"
+    },
+    {
+      "id": "10",
+      "expected": "NORTE-TAXI-1",
+      "latest": "NORTE-TAXI-2",
+      "sql": "NORTE-TAXI-1",
+      "order": [
+        "NORTE-TAXI-1",
+        "NORTE-TAXI-2"
+      ],
+      "qwen": "NORTE-TAXI-2"
+    },
+    {
+      "id": "11",
+      "expected": "NORTE-TAXI-2",
+      "latest": "NORTE-TAXI-2",
+      "sql": "NORTE-TAXI-2",
+      "order": [
+        "NORTE-TAXI-1",
+        "NORTE-TAXI-2"
+      ],
+      "qwen": "NORTE-TAXI-2"
+    },
+    {
+      "id": "12",
+      "expected": "NORTE-TAXI-2",
+      "latest": "NORTE-TAXI-2",
+      "sql": "NORTE-TAXI-2",
+      "order": [
+        "NORTE-TAXI-2",
+        "NORTE-TAXI-1"
+      ],
+      "qwen": "NORTE-TAXI-1"
+    },
+    {
+      "id": "13",
+      "expected": "NORTE-PARK-1",
+      "latest": "NORTE-PARK-2",
+      "sql": "NORTE-PARK-1",
+      "order": [
+        "NORTE-PARK-1",
+        "NORTE-PARK-2"
+      ],
+      "qwen": "NORTE-PARK-2"
+    },
+    {
+      "id": "14",
+      "expected": "REVIEW",
+      "latest": "NORTE-PARK-2",
+      "sql": "REVIEW",
+      "order": [
+        "NORTE-PARK-2",
+        "NORTE-PARK-1"
+      ],
+      "qwen": "NORTE-PARK-1"
+    },
+    {
+      "id": "15",
+      "expected": "REVIEW",
+      "latest": "NORTE-PARK-2",
+      "sql": "REVIEW",
+      "order": [
+        "NORTE-PARK-1",
+        "NORTE-PARK-2"
+      ],
+      "qwen": "NORTE-PARK-2"
+    },
+    {
+      "id": "16",
+      "expected": "NORTE-PARK-2",
+      "latest": "NORTE-PARK-2",
+      "sql": "NORTE-PARK-2",
+      "order": [
+        "NORTE-PARK-2",
+        "NORTE-PARK-1"
+      ],
+      "qwen": "NORTE-PARK-1"
+    },
+    {
+      "id": "17",
+      "expected": "NORTE-CAR-1",
+      "latest": "NORTE-CAR-2",
+      "sql": "NORTE-CAR-1",
+      "order": [
+        "NORTE-CAR-2",
+        "NORTE-CAR-1"
+      ],
+      "qwen": "NORTE-CAR-1"
+    },
+    {
+      "id": "18",
+      "expected": "REVIEW",
+      "latest": "NORTE-CAR-2",
+      "sql": "REVIEW",
+      "order": [
+        "NORTE-CAR-1",
+        "NORTE-CAR-2"
+      ],
+      "qwen": "NORTE-CAR-2"
+    },
+    {
+      "id": "19",
+      "expected": "REVIEW",
+      "latest": "NORTE-CAR-2",
+      "sql": "REVIEW",
+      "order": [
+        "NORTE-CAR-2",
+        "NORTE-CAR-1"
+      ],
+      "qwen": "NORTE-CAR-1"
+    },
+    {
+      "id": "20",
+      "expected": "NORTE-CAR-2",
+      "latest": "NORTE-CAR-2",
+      "sql": "NORTE-CAR-2",
+      "order": [
+        "NORTE-CAR-2",
+        "NORTE-CAR-1"
+      ],
+      "qwen": "NORTE-CAR-1"
+    },
+    {
+      "id": "21",
+      "expected": "NORTE-ADV-1",
+      "latest": "NORTE-ADV-2",
+      "sql": "NORTE-ADV-1",
+      "order": [
+        "NORTE-ADV-2",
+        "NORTE-ADV-1"
+      ],
+      "qwen": "NORTE-ADV-1"
+    },
+    {
+      "id": "22",
+      "expected": "NORTE-ADV-1",
+      "latest": "NORTE-ADV-2",
+      "sql": "NORTE-ADV-1",
+      "order": [
+        "NORTE-ADV-2",
+        "NORTE-ADV-1"
+      ],
+      "qwen": "NORTE-ADV-1"
+    },
+    {
+      "id": "23",
+      "expected": "NORTE-ADV-2",
+      "latest": "NORTE-ADV-2",
+      "sql": "NORTE-ADV-2",
+      "order": [
+        "NORTE-ADV-2",
+        "NORTE-ADV-1"
+      ],
+      "qwen": "NORTE-ADV-1"
+    },
+    {
+      "id": "24",
+      "expected": "NORTE-ADV-2",
+      "latest": "NORTE-ADV-2",
+      "sql": "NORTE-ADV-2",
+      "order": [
+        "NORTE-ADV-1",
+        "NORTE-ADV-2"
+      ],
+      "qwen": "NORTE-ADV-2"
+    },
+    {
+      "id": "25",
+      "expected": "NORTE-PAY-1",
+      "latest": "NORTE-PAY-2",
+      "sql": "NORTE-PAY-1",
+      "order": [
+        "NORTE-PAY-2",
+        "NORTE-PAY-1"
+      ],
+      "qwen": "NORTE-PAY-1"
+    },
+    {
+      "id": "26",
+      "expected": "NORTE-PAY-1",
+      "latest": "NORTE-PAY-2",
+      "sql": "NORTE-PAY-1",
+      "order": [
+        "NORTE-PAY-1",
+        "NORTE-PAY-2"
+      ],
+      "qwen": "NORTE-PAY-2"
+    },
+    {
+      "id": "27",
+      "expected": "NORTE-PAY-2",
+      "latest": "NORTE-PAY-2",
+      "sql": "NORTE-PAY-2",
+      "order": [
+        "NORTE-PAY-2",
+        "NORTE-PAY-1"
+      ],
+      "qwen": "NORTE-PAY-1"
+    },
+    {
+      "id": "28",
+      "expected": "NORTE-PAY-2",
+      "latest": "NORTE-PAY-2",
+      "sql": "NORTE-PAY-2",
+      "order": [
+        "NORTE-PAY-2",
+        "NORTE-PAY-1"
+      ],
+      "qwen": "NORTE-PAY-1"
+    },
+    {
+      "id": "29",
+      "expected": "NORTE-BUY-1",
+      "latest": "NORTE-BUY-2",
+      "sql": "NORTE-BUY-1",
+      "order": [
+        "NORTE-BUY-2",
+        "NORTE-BUY-1"
+      ],
+      "qwen": "NORTE-BUY-1"
+    },
+    {
+      "id": "30",
+      "expected": "NORTE-BUY-1",
+      "latest": "NORTE-BUY-2",
+      "sql": "NORTE-BUY-1",
+      "order": [
+        "NORTE-BUY-1",
+        "NORTE-BUY-2"
+      ],
+      "qwen": "NORTE-BUY-2"
+    },
+    {
+      "id": "31",
+      "expected": "NORTE-BUY-2",
+      "latest": "NORTE-BUY-2",
+      "sql": "NORTE-BUY-2",
+      "order": [
+        "NORTE-BUY-2",
+        "NORTE-BUY-1"
+      ],
+      "qwen": "NORTE-BUY-2"
+    },
+    {
+      "id": "32",
+      "expected": "NORTE-BUY-2",
+      "latest": "NORTE-BUY-2",
+      "sql": "NORTE-BUY-2",
+      "order": [
+        "NORTE-BUY-1",
+        "NORTE-BUY-2"
+      ],
+      "qwen": "NORTE-BUY-2"
+    }
+  ]
+}
