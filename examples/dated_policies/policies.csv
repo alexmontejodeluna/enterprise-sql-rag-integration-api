@@ -1,0 +1,19 @@
+tenant,family,roles,terms,version,status,published,valid_from,valid_until,excerpt
+NORTE,HOT,staff|finance,hotel alojamiento pernocta,1,approved,2025-12-10,2026-01-01,2026-10-01,El máximo reembolsable por noche de hotel es de 90 €.
+NORTE,HOT,staff|finance,hotel alojamiento pernocta,2,approved,2026-09-10,2026-10-01,,El máximo reembolsable por noche de hotel es de 120 €.
+NORTE,HOT,staff|finance,hotel alojamiento pernocta,3,draft,2026-12-01,2026-10-01,,El máximo reembolsable por noche de hotel es de 155 €.
+SUR,HOT,staff|finance,hotel alojamiento pernocta,1,approved,2025-12-01,2026-01-01,,El máximo reembolsable por noche de hotel es de 75 €.
+NORTE,MEAL,staff|finance,dietas comida manutención,1,approved,2025-12-15,2026-01-01,2026-05-01,La dieta diaria de manutención es de 32 €.
+NORTE,MEAL,staff|finance,dietas comida manutención,2,approved,2026-04-20,2026-05-01,,La dieta diaria de manutención es de 38 €.
+NORTE,TAXI,staff|finance,taxi taxis,1,approved,2025-11-18,2026-01-01,2026-06-01,Se autorizan hasta 35 € por trayecto en taxi.
+NORTE,TAXI,staff|finance,taxi taxis,2,approved,2026-05-02,2026-06-01,,Se autorizan hasta 30 € por trayecto en taxi.
+NORTE,PARK,staff|finance,aparcamiento parking estacionamiento,1,approved,2025-11-01,2026-01-01,2026-07-01,El aparcamiento se reembolsa hasta 15 € al día.
+NORTE,PARK,staff|finance,aparcamiento parking estacionamiento,2,approved,2026-06-10,2026-07-10,,El aparcamiento se reembolsa hasta 20 € al día.
+NORTE,CAR,staff|finance,alquiler coche vehículo,1,approved,2025-12-09,2026-01-01,2026-09-15,El límite diario para un coche de alquiler es de 60 €.
+NORTE,CAR,staff|finance,alquiler coche vehículo,2,approved,2026-08-03,2026-09-01,,El límite diario para un coche de alquiler es de 80 €.
+NORTE,ADV,finance,anticipo anticipos,1,approved,2025-11-17,2026-01-01,2026-04-01,El anticipo máximo a proveedores es del 20 % del pedido.
+NORTE,ADV,finance,anticipo anticipos,2,approved,2026-03-19,2026-04-01,,El anticipo máximo a proveedores es del 15 % del pedido.
+NORTE,PAY,finance,remesas remesa transferencias,1,approved,2025-12-01,2026-01-01,2026-08-01,Las remesas se cierran a las 13.00.
+NORTE,PAY,finance,remesas remesa transferencias,2,approved,2026-07-11,2026-08-01,,Las remesas se cierran a las 12.30.
+NORTE,BUY,finance,compra compras adquisiciones,1,approved,2025-12-11,2026-01-01,2026-11-01,Se requiere una segunda firma para compras de 2000 € o más.
+NORTE,BUY,finance,compra compras adquisiciones,2,approved,2026-10-07,2026-11-01,,Se requiere una segunda firma para compras de 1500 € o más.

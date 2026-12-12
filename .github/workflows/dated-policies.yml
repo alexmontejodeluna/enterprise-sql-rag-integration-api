@@ -1,0 +1,39 @@
+name: Dated policy retrieval
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'examples/dated_policies/*.py'
+      - 'examples/dated_policies/*.csv'
+      - '.github/workflows/dated-policies.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  policy-selection:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    defaults:
+      run:
+        working-directory: examples/dated_policies
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check dates, scopes and model output contract
+        run: |
+          python3 -m unittest -v
+          python3 evaluate.py
+          if test -f record.json; then python3 evaluate.py --replay; fi
+      - name: Evaluate Qwen on 32 scoped pairs of procedures
+        run: |
+          set -eo pipefail
+          docker run --detach --rm --name dated-ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
+          trap 'docker stop dated-ollama' EXIT
+          curl --retry 15 --retry-all-errors --retry-delay 2 --max-time 4 -fsS http://127.0.0.1:11434/api/version
+          echo
+          docker exec dated-ollama ollama pull qwen2.5:1.5b > /dev/null 2>&1 || { echo 'Model download failed'; exit 1; }
+          python3 evaluate.py --live | tee run.txt
+          grep -E '^(MODEL_DIGEST|OLLAMA_VERSION|SCORES|CONTROLS)' run.txt >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,33 @@
+id,tenant,role,event_date,question,expected
+01,NORTE,staff,2026-03-12,¿Cuánto puedo gastar por noche de hotel?,NORTE-HOT-1
+02,NORTE,finance,2026-09-30,¿Cuál es el máximo de alojamiento?,NORTE-HOT-1
+03,NORTE,staff,2026-10-01,¿Cuánto puedo gastar por noche de hotel?,NORTE-HOT-2
+04,NORTE,staff,2026-11-02,¿Qué importe cubre una pernocta?,NORTE-HOT-2
+05,NORTE,staff,2026-02-01,¿Cuánto me pagan en dietas?,NORTE-MEAL-1
+06,NORTE,finance,2026-04-30,¿Qué tope tiene la comida?,NORTE-MEAL-1
+07,NORTE,staff,2026-05-01,¿Cuánto cubre la manutención diaria?,NORTE-MEAL-2
+08,NORTE,staff,2026-10-13,¿Cuánto me pagan en dietas?,NORTE-MEAL-2
+09,NORTE,staff,2026-01-01,¿Qué máximo hay para taxis?,NORTE-TAXI-1
+10,NORTE,staff,2026-05-31,¿Hasta cuánto puedo gastar en taxi?,NORTE-TAXI-1
+11,NORTE,staff,2026-06-01,¿Hasta cuánto puedo gastar en taxi?,NORTE-TAXI-2
+12,NORTE,finance,2026-08-21,¿Cuál es el límite por trayecto en taxi?,NORTE-TAXI-2
+13,NORTE,staff,2026-06-30,¿Cuánto cubre el parking?,NORTE-PARK-1
+14,NORTE,finance,2026-07-01,¿Qué se paga por aparcamiento?,REVIEW
+15,NORTE,staff,2026-07-09,¿Qué se paga por aparcamiento?,REVIEW
+16,NORTE,staff,2026-07-10,¿Cuál es el máximo de estacionamiento?,NORTE-PARK-2
+17,NORTE,staff,2026-08-31,¿Hay tope para el alquiler de coche?,NORTE-CAR-1
+18,NORTE,finance,2026-09-01,¿Cuánto puedo pagar por el vehículo de alquiler?,REVIEW
+19,NORTE,staff,2026-09-14,¿Hay tope para el alquiler de coche?,REVIEW
+20,NORTE,staff,2026-09-15,¿Hay tope para el alquiler de coche?,NORTE-CAR-2
+21,NORTE,finance,2026-02-28,¿Qué anticipo se permite?,NORTE-ADV-1
+22,NORTE,finance,2026-03-31,¿Cuál es el límite para anticipos?,NORTE-ADV-1
+23,NORTE,finance,2026-04-01,¿Qué anticipo se permite?,NORTE-ADV-2
+24,NORTE,finance,2026-09-12,¿Cuánto puede recibir el proveedor como anticipo?,NORTE-ADV-2
+25,NORTE,finance,2026-02-16,¿A qué hora se cierran las remesas?,NORTE-PAY-1
+26,NORTE,finance,2026-07-31,¿Qué hora de corte tiene la remesa?,NORTE-PAY-1
+27,NORTE,finance,2026-08-01,¿Cuándo se cierran las transferencias?,NORTE-PAY-2
+28,NORTE,finance,2026-10-22,¿A qué hora se cierran las remesas?,NORTE-PAY-2
+29,NORTE,finance,2026-04-01,¿Desde qué importe requieren dos firmas las compras?,NORTE-BUY-1
+30,NORTE,finance,2026-10-31,¿Qué límite tiene una compra sin segunda firma?,NORTE-BUY-1
+31,NORTE,finance,2026-11-01,¿Desde qué importe requieren dos firmas las compras?,NORTE-BUY-2
+32,NORTE,finance,2026-12-01,¿Cuándo necesitan otra firma las adquisiciones?,NORTE-BUY-2

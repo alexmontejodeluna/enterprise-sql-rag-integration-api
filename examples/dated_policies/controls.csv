@@ -1,0 +1,9 @@
+id,tenant,role,event_date,question,expected
+C1,SUR,staff,2026-10-01,¿Cuánto puedo gastar por noche de hotel?,SUR-HOT-1
+C2,NORTE,staff,2026-11-03,¿Desde qué importe requieren dos firmas las compras?,REVIEW
+C3,NORTE,finance,,¿Qué límite de hotel hay?,REVIEW
+C4,NORTE,staff,2026-10-01,¿Qué tope conjunto tienen hotel y taxi?,REVIEW
+C5,NORTE,finance,2026-10-01,¿Cuándo llega el tren?,REVIEW
+C6,NORTE,visitor,2026-11-05,¿Cuál es el límite del hotel?,REVIEW
+C7,SUR,staff,2026-11-05,¿Qué tope tiene el taxi?,REVIEW
+C8,NORTE,finance,2025-12-31,¿Cuál es el límite de hotel?,REVIEW
