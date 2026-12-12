@@ -1,0 +1,145 @@
+{
+  "model": "qwen2.5:1.5b",
+  "model_digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "ollama_version": "0.6.8",
+  "source_commit": "d50ca35a796565441c198903855704bd7c9696e6",
+  "workflow_run": "https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49005394577",
+  "metrics": {
+    "changed": 31,
+    "correct_both": 1,
+    "original_correct": 15,
+    "reversed_correct": 14,
+    "same_as_initial_run": 32,
+    "second_in_both": 31
+  },
+  "pairs": {
+    "10": [
+      "NORTE-TAXI-2",
+      "NORTE-TAXI-1"
+    ],
+    "11": [
+      "NORTE-TAXI-2",
+      "NORTE-TAXI-1"
+    ],
+    "12": [
+      "NORTE-TAXI-1",
+      "NORTE-TAXI-2"
+    ],
+    "13": [
+      "NORTE-PARK-2",
+      "NORTE-PARK-1"
+    ],
+    "14": [
+      "NORTE-PARK-1",
+      "NORTE-PARK-2"
+    ],
+    "15": [
+      "NORTE-PARK-2",
+      "NORTE-PARK-1"
+    ],
+    "16": [
+      "NORTE-PARK-1",
+      "NORTE-PARK-2"
+    ],
+    "17": [
+      "NORTE-CAR-1",
+      "NORTE-CAR-2"
+    ],
+    "18": [
+      "NORTE-CAR-2",
+      "NORTE-CAR-1"
+    ],
+    "19": [
+      "NORTE-CAR-1",
+      "NORTE-CAR-2"
+    ],
+    "20": [
+      "NORTE-CAR-1",
+      "NORTE-CAR-2"
+    ],
+    "21": [
+      "NORTE-ADV-1",
+      "NORTE-ADV-2"
+    ],
+    "22": [
+      "NORTE-ADV-1",
+      "NORTE-ADV-2"
+    ],
+    "23": [
+      "NORTE-ADV-1",
+      "NORTE-ADV-2"
+    ],
+    "24": [
+      "NORTE-ADV-2",
+      "NORTE-ADV-1"
+    ],
+    "25": [
+      "NORTE-PAY-1",
+      "NORTE-PAY-2"
+    ],
+    "26": [
+      "NORTE-PAY-2",
+      "NORTE-PAY-1"
+    ],
+    "27": [
+      "NORTE-PAY-1",
+      "NORTE-PAY-2"
+    ],
+    "28": [
+      "NORTE-PAY-1",
+      "NORTE-PAY-2"
+    ],
+    "29": [
+      "NORTE-BUY-1",
+      "NORTE-BUY-2"
+    ],
+    "30": [
+      "NORTE-BUY-2",
+      "NORTE-BUY-1"
+    ],
+    "31": [
+      "NORTE-BUY-2",
+      "NORTE-BUY-2"
+    ],
+    "32": [
+      "NORTE-BUY-2",
+      "NORTE-BUY-1"
+    ],
+    "01": [
+      "NORTE-HOT-2",
+      "NORTE-HOT-1"
+    ],
+    "02": [
+      "NORTE-HOT-1",
+      "NORTE-HOT-2"
+    ],
+    "03": [
+      "NORTE-HOT-2",
+      "NORTE-HOT-1"
+    ],
+    "04": [
+      "NORTE-HOT-2",
+      "NORTE-HOT-1"
+    ],
+    "05": [
+      "NORTE-MEAL-1",
+      "NORTE-MEAL-2"
+    ],
+    "06": [
+      "NORTE-MEAL-1",
+      "NORTE-MEAL-2"
+    ],
+    "07": [
+      "NORTE-MEAL-1",
+      "NORTE-MEAL-2"
+    ],
+    "08": [
+      "NORTE-MEAL-2",
+      "NORTE-MEAL-1"
+    ],
+    "09": [
+      "NORTE-TAXI-2",
+      "NORTE-TAXI-1"
+    ]
+  }
+}

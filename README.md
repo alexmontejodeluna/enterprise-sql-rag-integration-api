@@ -1,5 +1,9 @@
 # Enterprise SQL + RAG Integration API (`enterprise-sql-rag-integration-api`)
 
+**[Try the interactive policy demo](https://htmlpreview.github.io/?https://raw.githubusercontent.com/alexmontejodeluna/enterprise-sql-rag-integration-api/d50ca35a796565441c198903855704bd7c9696e6/examples/dated_policies/demo.html)** · [Code, data and results](examples/dated_policies) · [Paired evaluation](examples/dated_policies/order.json)
+
+Should a hotel stay be reimbursed up to €90 or €120? Change the transaction date or the caller’s role. In 32 synthetic cases the SQL filter returned 28 exact citations and held four ambiguous or uncovered cases for review.
+
 ![Enterprise SQL + RAG Integration Overview](assets/integration_api_overview.png)
 
 ## Why This Project Exists
