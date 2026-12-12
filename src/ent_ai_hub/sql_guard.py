@@ -35,7 +35,7 @@ class SqlGuardVerdict:
 
 
 class GuardedSqlExecutor:
-    """Strict Read-Only SQL AST/Allowlist & RBAC Guard enforcing SELECT-only, zero comments, and LIMIT <= 50."""
+    """Read-only SQL guard: regex statement allowlist, comment/stacked-query blocking, RBAC table/column checks and LIMIT <= 50, backed by PRAGMA query_only at execution time. It does not parse a full SQL AST."""
 
     def __init__(self, conn: sqlite3.Connection, max_rows: int = 50) -> None:
         self.conn = conn

@@ -15,7 +15,7 @@ from ent_ai_hub.benchmark import IntegrationBenchmarkReport
 _NAMES = {
     "unprotected_direct": "Unprotected\nDirect",
     "naive_keyword_filter": "Naive Keyword\nFilter",
-    "guarded_enterprise_hub": "Guarded Hub\n(AST+RBAC+CB)",
+    "guarded_enterprise_hub": "Guarded Hub\n(Allowlist+RBAC+CB)",
 }
 _COLORS = ["#DC2626", "#F59E0B", "#059669"]
 
