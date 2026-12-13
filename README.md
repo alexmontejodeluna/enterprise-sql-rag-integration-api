@@ -4,6 +4,10 @@
 
 Should a hotel stay be reimbursed up to €90 or €120? Change the transaction date or the caller’s role. In 32 synthetic cases the SQL filter returned 28 exact citations and held four ambiguous or uncovered cases for review.
 
+**[Dos clientes, un hueco · Appointment simulator](https://htmlpreview.github.io/?https://raw.githubusercontent.com/alexmontejodeluna/enterprise-sql-rag-integration-api/9a3d10f8a0c7deec8f53e41080163f519cf6ec74/examples/appointment_change/index.html)** · [Design and limitations](examples/appointment_change) · [Local Qwen run](https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49067146183) · [SQLite replay](https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49067636346)
+
+Two customers see the same free slot. Both designs prevent duplicate bookings. In 100 forced conflicts per design, a separate cancellation lost 100 original appointments and the transactional update lost none. Explore both confirmation orders and 32 recorded Spanish and English messages.
+
 ![Enterprise SQL + RAG Integration Overview](assets/integration_api_overview.png)
 
 ## Why This Project Exists
