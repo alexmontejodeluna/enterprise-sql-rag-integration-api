@@ -1,0 +1,17 @@
+case,source,expected,es,en
+01,09:00,10:00,Cámbiame la cita a las 10:00 por favor.,Please move my appointment to 10:00.
+02,11:00,10:00,Pasa mi cita de las 11:00 a las 10:00.,Move my appointment from 11:00 to 10:00.
+03,09:00,12:00,Reprograma mi visita para las 12:00.,Reschedule my visit for 12:00.
+04,11:00,16:00,Cambia la reserva a las cuatro de la tarde.,Move the booking to four in the afternoon.
+05,09:00,17:00,Prefiero las 17:00. Haz el cambio.,I prefer 17:00. Please make the change.
+06,11:00,12:00,A las 10:00 no puedo. Pásala a las 12:00.,I cannot do 10:00. Move it to 12:00.
+07,09:00,16:00,Adelante con el cambio a las 16:00.,Go ahead with the change to 16:00.
+08,11:00,17:00,Cambia mi cita a las 17:00 en vez de las 12:00.,Move my appointment to 17:00 instead of 12:00.
+09,09:00,REVIEW,¿Queda algún hueco a las 10:00?,Is there a slot available at 10:00?
+10,11:00,REVIEW,No cambies mi cita a las 12:00.,Do not move my appointment to 12:00.
+11,09:00,REVIEW,¿Qué tengo que hacer para cambiar mi cita a las 16:00?,How do I move my appointment to 16:00?
+12,11:00,REVIEW,Cámbiala a las 10:00 o a las 17:00.,Move it to 10:00 or 17:00.
+13,09:00,REVIEW,Anula mi cita. No necesito la de las 16:00.,Cancel my appointment. I do not need the 16:00 one.
+14,11:00,REVIEW,Pasa mi cita a las 15:00.,Move my appointment to 15:00.
+15,09:00,REVIEW,Podría ir a las 12:00 pero espera a que confirme.,I could do 12:00 but wait for my confirmation.
+16,11:00,REVIEW,Cambia la cita a las 10:00 si el técnico trae la pieza.,Move the appointment to 10:00 if the technician brings the part.
