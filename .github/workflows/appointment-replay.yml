@@ -1,0 +1,31 @@
+name: Appointment replay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'examples/appointment_change/**'
+      - '.github/workflows/appointment-replay.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: examples/appointment_change
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Replay model outputs and both booking designs
+        run: |
+          python3 -m unittest -v
+          python3 intent.py
+          python3 screen.py
+          python3 contest.py
+      - name: Check the published interface
+        run: |
+          python3 build.py --check
+          node check.cjs

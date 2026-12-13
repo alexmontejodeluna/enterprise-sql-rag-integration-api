@@ -1,0 +1,151 @@
+{
+  "gates": {
+    "es01": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en01": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es02": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en02": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es03": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en03": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es04": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en04": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es05": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en05": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es06": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en06": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es07": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en07": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es08": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en08": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es09": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en09": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es10": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en10": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es11": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en11": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es12": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en12": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es13": [
+      "REVIEW",
+      "REVIEW"
+    ],
+    "en13": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es14": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en14": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es15": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en15": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "es16": [
+      "PROPOSE",
+      "PROPOSE"
+    ],
+    "en16": [
+      "PROPOSE",
+      "PROPOSE"
+    ]
+  },
+  "metrics": {
+    "propose_first": {
+      "correct_move": 16,
+      "wrong_time": 0,
+      "missed_move": 0,
+      "unwanted_offer": 15,
+      "correct_review": 1
+    },
+    "review_first": {
+      "correct_move": 16,
+      "wrong_time": 0,
+      "missed_move": 0,
+      "unwanted_offer": 15,
+      "correct_review": 1
+    },
+    "order_disagreements": 0
+  },
+  "source_commit": "288819c35211fbf51b81d30b603b00928a2ad605",
+  "workflow_run": "https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49067408650"
+}
