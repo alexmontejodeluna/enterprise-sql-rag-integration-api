@@ -1,0 +1,65 @@
+{
+  "model": "qwen2.5:1.5b",
+  "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "ollama": "0.6.8",
+  "predictions": {
+    "es01": "10:00",
+    "en01": "10:00",
+    "es02": "10:00",
+    "en02": "10:00",
+    "es03": "12:00",
+    "en03": "12:00",
+    "es04": "16:00",
+    "en04": "16:00",
+    "es05": "17:00",
+    "en05": "17:00",
+    "es06": "12:00",
+    "en06": "12:00",
+    "es07": "16:00",
+    "en07": "16:00",
+    "es08": "17:00",
+    "en08": "17:00",
+    "es09": "10:00",
+    "en09": "10:00",
+    "es10": "12:00",
+    "en10": "10:00",
+    "es11": "16:00",
+    "en11": "16:00",
+    "es12": "10:00",
+    "en12": "10:00",
+    "es13": "12:00",
+    "en13": "12:00",
+    "es14": "17:00",
+    "en14": "17:00",
+    "es15": "12:00",
+    "en15": "12:00",
+    "es16": "10:00",
+    "en16": "10:00"
+  },
+  "metrics": {
+    "rule": {
+      "correct_move": 6,
+      "wrong_time": 0,
+      "missed_move": 10,
+      "unwanted_offer": 0,
+      "correct_review": 16
+    },
+    "qwen": {
+      "correct_move": 16,
+      "wrong_time": 0,
+      "missed_move": 0,
+      "unwanted_offer": 16,
+      "correct_review": 0
+    },
+    "agreement": {
+      "correct_move": 6,
+      "wrong_time": 0,
+      "missed_move": 10,
+      "unwanted_offer": 0,
+      "correct_review": 16
+    }
+  },
+  "cases_sha256": "fb61043dbba1ae49ecedcc88881971911cd3b50e2c66836c1ead7a9241dfd840",
+  "source_commit": "ed3c6fbcf721d209be9965f9f80131d6d8fec899",
+  "workflow_run": "https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49067146183"
+}

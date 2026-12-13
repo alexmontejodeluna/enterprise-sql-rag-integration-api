@@ -1,0 +1,36 @@
+name: Appointment intent follow-up
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'examples/appointment_change/screen.py'
+      - '.github/workflows/appointment-screen.yml'
+permissions:
+  contents: read
+jobs:
+  local-model:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: examples/appointment_change
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Reproduce workflow controls and appointment transitions
+        run: |
+          python3 -m unittest -v
+          python3 intent.py
+          python3 contest.py
+      - name: Compare both label orders for an explicit intent check
+        run: |
+          set -eo pipefail
+          docker run --detach --rm --name booking-ollama -p 127.0.0.1:11434:11434 ollama/ollama:0.6.8
+          trap 'docker stop booking-ollama' EXIT
+          curl --retry 15 --retry-all-errors --retry-delay 2 --max-time 4 -fsS http://127.0.0.1:11434/api/version
+          echo
+          docker exec booking-ollama ollama pull qwen2.5:1.5b > /dev/null 2>&1 || { echo 'Model download failed'; exit 1; }
+          python3 screen.py --live | tee run.txt
+          grep '^GATE_RESULT ' run.txt >> "$GITHUB_STEP_SUMMARY"

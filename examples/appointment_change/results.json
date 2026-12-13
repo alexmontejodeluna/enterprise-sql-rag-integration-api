@@ -1,0 +1,36 @@
+{
+  "rounds_per_design": 100,
+  "target": "10:00",
+  "original": {
+    "A": "09:00",
+    "B": "11:00"
+  },
+  "split": {
+    "moved": 100,
+    "duplicate": 0,
+    "lost_original": 100,
+    "kept_original": 0,
+    "receipts": 0
+  },
+  "atomic": {
+    "moved": 100,
+    "duplicate": 0,
+    "lost_original": 0,
+    "kept_original": 100,
+    "receipts": 200
+  },
+  "handoff": {
+    "example_ids": [
+      "es01",
+      "es02"
+    ],
+    "decisions": [
+      "MOVED",
+      "TAKEN"
+    ],
+    "final": {
+      "A": "10:00",
+      "B": "11:00"
+    }
+  }
+}
