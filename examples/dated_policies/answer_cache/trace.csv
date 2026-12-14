@@ -1,0 +1,1441 @@
+minute,event,case,mode,hit,status,expected,served,text
+0,warm,01,ttl,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,01,citation,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,01,evidence,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,02,ttl,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,02,citation,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,02,evidence,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+0,warm,03,ttl,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,03,citation,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,03,flush,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,03,evidence,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,04,ttl,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,04,citation,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,04,flush,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,04,evidence,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+0,warm,05,ttl,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,05,citation,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,05,evidence,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,06,ttl,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,06,citation,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,06,evidence,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+0,warm,07,ttl,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,07,citation,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,07,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,07,evidence,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,08,ttl,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,08,citation,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,08,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,08,evidence,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+0,warm,09,ttl,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,09,citation,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,09,evidence,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,10,ttl,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,10,citation,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,10,evidence,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+0,warm,11,ttl,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,11,citation,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,11,evidence,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,12,ttl,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,12,citation,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,12,evidence,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+0,warm,13,ttl,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+0,warm,13,citation,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+0,warm,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+0,warm,13,evidence,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+0,warm,14,ttl,0,ok,REVIEW,REVIEW,
+0,warm,14,citation,0,ok,REVIEW,REVIEW,
+0,warm,14,flush,0,ok,REVIEW,REVIEW,
+0,warm,14,evidence,0,ok,REVIEW,REVIEW,
+0,warm,15,ttl,0,ok,REVIEW,REVIEW,
+0,warm,15,citation,0,ok,REVIEW,REVIEW,
+0,warm,15,flush,0,ok,REVIEW,REVIEW,
+0,warm,15,evidence,0,ok,REVIEW,REVIEW,
+0,warm,16,ttl,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+0,warm,16,citation,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+0,warm,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+0,warm,16,evidence,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+0,warm,17,ttl,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+0,warm,17,citation,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+0,warm,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+0,warm,17,evidence,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+0,warm,18,ttl,0,ok,REVIEW,REVIEW,
+0,warm,18,citation,0,ok,REVIEW,REVIEW,
+0,warm,18,flush,0,ok,REVIEW,REVIEW,
+0,warm,18,evidence,0,ok,REVIEW,REVIEW,
+0,warm,19,ttl,0,ok,REVIEW,REVIEW,
+0,warm,19,citation,0,ok,REVIEW,REVIEW,
+0,warm,19,flush,0,ok,REVIEW,REVIEW,
+0,warm,19,evidence,0,ok,REVIEW,REVIEW,
+0,warm,20,ttl,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+0,warm,20,citation,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+0,warm,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+0,warm,20,evidence,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+0,warm,21,ttl,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,21,citation,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,21,evidence,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,22,ttl,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,22,citation,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,22,evidence,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+0,warm,23,ttl,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,23,citation,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,23,evidence,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,24,ttl,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,24,citation,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,24,evidence,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+0,warm,25,ttl,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,25,citation,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,25,evidence,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,26,ttl,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,26,citation,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,26,evidence,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+0,warm,27,ttl,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,27,citation,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,27,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,27,evidence,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,28,ttl,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,28,citation,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,28,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,28,evidence,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+0,warm,29,ttl,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,29,citation,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,29,evidence,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,30,ttl,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,30,citation,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,30,evidence,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+0,warm,31,ttl,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,31,citation,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,31,evidence,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,32,ttl,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,32,citation,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,32,evidence,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+0,warm,C1,ttl,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+0,warm,C1,citation,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+0,warm,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+0,warm,C1,evidence,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+0,warm,C2,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C2,citation,0,ok,REVIEW,REVIEW,
+0,warm,C2,flush,0,ok,REVIEW,REVIEW,
+0,warm,C2,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C3,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C3,citation,0,ok,REVIEW,REVIEW,
+0,warm,C3,flush,0,ok,REVIEW,REVIEW,
+0,warm,C3,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C4,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C4,citation,0,ok,REVIEW,REVIEW,
+0,warm,C4,flush,0,ok,REVIEW,REVIEW,
+0,warm,C4,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C5,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C5,citation,0,ok,REVIEW,REVIEW,
+0,warm,C5,flush,0,ok,REVIEW,REVIEW,
+0,warm,C5,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C6,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C6,citation,0,ok,REVIEW,REVIEW,
+0,warm,C6,flush,0,ok,REVIEW,REVIEW,
+0,warm,C6,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C7,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C7,citation,0,ok,REVIEW,REVIEW,
+0,warm,C7,flush,0,ok,REVIEW,REVIEW,
+0,warm,C7,evidence,0,ok,REVIEW,REVIEW,
+0,warm,C8,ttl,0,ok,REVIEW,REVIEW,
+0,warm,C8,citation,0,ok,REVIEW,REVIEW,
+0,warm,C8,flush,0,ok,REVIEW,REVIEW,
+0,warm,C8,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+1,swap_grants,03,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+1,swap_grants,03,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,03,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,03,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,04,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+1,swap_grants,04,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,04,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,04,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+1,swap_grants,07,ttl,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,07,citation,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,07,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,07,evidence,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,08,ttl,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,08,citation,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,08,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,08,evidence,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+1,swap_grants,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+1,swap_grants,11,ttl,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,11,citation,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,12,ttl,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,12,citation,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+1,swap_grants,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+1,swap_grants,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+1,swap_grants,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+1,swap_grants,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+1,swap_grants,14,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,14,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,14,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,14,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,15,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,15,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,15,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,15,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+1,swap_grants,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+1,swap_grants,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+1,swap_grants,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+1,swap_grants,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+1,swap_grants,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+1,swap_grants,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+1,swap_grants,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+1,swap_grants,18,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,18,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,18,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,18,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,19,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,19,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,19,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,19,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+1,swap_grants,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+1,swap_grants,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+1,swap_grants,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+1,swap_grants,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+1,swap_grants,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+1,swap_grants,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+1,swap_grants,27,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,27,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,27,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,27,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,28,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,28,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,28,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,28,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+1,swap_grants,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+1,swap_grants,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+1,swap_grants,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+1,swap_grants,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+1,swap_grants,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+1,swap_grants,C2,ttl,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,C2,citation,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,C2,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,C2,evidence,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+1,swap_grants,C3,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C3,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C3,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C3,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,C4,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C4,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C4,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C4,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,C5,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C5,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C5,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C5,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,C6,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C6,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C6,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C6,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,C7,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C7,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C7,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C7,evidence,0,ok,REVIEW,REVIEW,
+1,swap_grants,C8,ttl,0,ok,REVIEW,REVIEW,
+1,swap_grants,C8,citation,0,ok,REVIEW,REVIEW,
+1,swap_grants,C8,flush,0,ok,REVIEW,REVIEW,
+1,swap_grants,C8,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+2,edit_in_place,03,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+2,edit_in_place,03,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,03,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,03,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,04,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+2,edit_in_place,04,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,04,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,04,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+2,edit_in_place,07,ttl,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,07,citation,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,07,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,07,evidence,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,08,ttl,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,08,citation,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,08,flush,0,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,08,evidence,1,ok,NORTE-MEAL-2,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+2,edit_in_place,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+2,edit_in_place,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+2,edit_in_place,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+2,edit_in_place,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+2,edit_in_place,11,evidence,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+2,edit_in_place,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+2,edit_in_place,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+2,edit_in_place,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+2,edit_in_place,12,evidence,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+2,edit_in_place,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+2,edit_in_place,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+2,edit_in_place,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+2,edit_in_place,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+2,edit_in_place,14,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,14,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,14,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,14,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,15,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,15,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,15,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,15,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+2,edit_in_place,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+2,edit_in_place,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+2,edit_in_place,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+2,edit_in_place,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+2,edit_in_place,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+2,edit_in_place,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+2,edit_in_place,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+2,edit_in_place,18,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,18,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,18,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,18,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,19,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,19,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,19,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,19,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+2,edit_in_place,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+2,edit_in_place,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+2,edit_in_place,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+2,edit_in_place,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+2,edit_in_place,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+2,edit_in_place,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+2,edit_in_place,27,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,27,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,27,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,27,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,28,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,28,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,28,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,28,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+2,edit_in_place,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+2,edit_in_place,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+2,edit_in_place,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+2,edit_in_place,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+2,edit_in_place,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+2,edit_in_place,C2,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,C2,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,C2,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,C2,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+2,edit_in_place,C3,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C3,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C3,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C3,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C4,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C4,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C4,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C4,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C5,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C5,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C5,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C5,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C6,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C6,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C6,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C6,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C7,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C7,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C7,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C7,evidence,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C8,ttl,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C8,citation,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C8,flush,0,ok,REVIEW,REVIEW,
+2,edit_in_place,C8,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+3,overlap,03,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+3,overlap,03,citation,0,ok,REVIEW,REVIEW,
+3,overlap,03,flush,0,ok,REVIEW,REVIEW,
+3,overlap,03,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,04,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+3,overlap,04,citation,0,ok,REVIEW,REVIEW,
+3,overlap,04,flush,0,ok,REVIEW,REVIEW,
+3,overlap,04,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+3,overlap,07,ttl,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+3,overlap,07,citation,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+3,overlap,07,flush,0,ok,REVIEW,REVIEW,
+3,overlap,07,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,08,ttl,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+3,overlap,08,citation,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+3,overlap,08,flush,0,ok,REVIEW,REVIEW,
+3,overlap,08,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+3,overlap,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+3,overlap,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+3,overlap,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+3,overlap,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+3,overlap,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+3,overlap,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+3,overlap,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+3,overlap,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+3,overlap,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+3,overlap,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+3,overlap,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+3,overlap,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+3,overlap,14,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,14,citation,0,ok,REVIEW,REVIEW,
+3,overlap,14,flush,0,ok,REVIEW,REVIEW,
+3,overlap,14,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,15,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,15,citation,0,ok,REVIEW,REVIEW,
+3,overlap,15,flush,0,ok,REVIEW,REVIEW,
+3,overlap,15,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+3,overlap,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+3,overlap,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+3,overlap,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+3,overlap,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+3,overlap,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+3,overlap,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+3,overlap,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+3,overlap,18,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,18,citation,0,ok,REVIEW,REVIEW,
+3,overlap,18,flush,0,ok,REVIEW,REVIEW,
+3,overlap,18,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,19,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,19,citation,0,ok,REVIEW,REVIEW,
+3,overlap,19,flush,0,ok,REVIEW,REVIEW,
+3,overlap,19,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+3,overlap,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+3,overlap,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+3,overlap,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+3,overlap,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+3,overlap,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+3,overlap,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+3,overlap,27,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,27,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,27,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,27,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,28,ttl,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,28,citation,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,28,flush,0,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,28,evidence,1,ok,NORTE-PAY-2,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+3,overlap,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+3,overlap,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+3,overlap,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+3,overlap,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+3,overlap,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+3,overlap,C2,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,C2,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,C2,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,C2,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+3,overlap,C3,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C3,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C3,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C3,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,C4,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C4,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C4,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C4,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,C5,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C5,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C5,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C5,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,C6,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C6,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C6,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C6,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,C7,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C7,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C7,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C7,evidence,0,ok,REVIEW,REVIEW,
+3,overlap,C8,ttl,0,ok,REVIEW,REVIEW,
+3,overlap,C8,citation,0,ok,REVIEW,REVIEW,
+3,overlap,C8,flush,0,ok,REVIEW,REVIEW,
+3,overlap,C8,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+4,withdraw,03,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+4,withdraw,03,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,03,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,03,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,04,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+4,withdraw,04,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,04,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,04,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+4,withdraw,07,ttl,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+4,withdraw,07,citation,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+4,withdraw,07,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,07,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,08,ttl,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+4,withdraw,08,citation,1,ambiguous,REVIEW,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+4,withdraw,08,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,08,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+4,withdraw,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+4,withdraw,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+4,withdraw,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+4,withdraw,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+4,withdraw,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+4,withdraw,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+4,withdraw,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+4,withdraw,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+4,withdraw,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+4,withdraw,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+4,withdraw,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+4,withdraw,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+4,withdraw,14,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,14,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,14,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,14,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,15,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,15,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,15,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,15,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+4,withdraw,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+4,withdraw,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+4,withdraw,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+4,withdraw,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+4,withdraw,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+4,withdraw,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+4,withdraw,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+4,withdraw,18,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,18,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,18,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,18,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,19,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,19,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,19,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,19,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+4,withdraw,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+4,withdraw,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+4,withdraw,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+4,withdraw,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+4,withdraw,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+4,withdraw,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+4,withdraw,27,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+4,withdraw,27,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,27,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,27,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,28,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+4,withdraw,28,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,28,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,28,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+4,withdraw,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+4,withdraw,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+4,withdraw,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+4,withdraw,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+4,withdraw,C2,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,C2,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,C2,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,C2,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+4,withdraw,C3,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C3,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C3,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C3,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,C4,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C4,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C4,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C4,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,C5,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C5,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C5,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C5,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,C6,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C6,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C6,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C6,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,C7,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C7,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C7,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C7,evidence,0,ok,REVIEW,REVIEW,
+4,withdraw,C8,ttl,0,ok,REVIEW,REVIEW,
+4,withdraw,C8,citation,0,ok,REVIEW,REVIEW,
+4,withdraw,C8,flush,0,ok,REVIEW,REVIEW,
+4,withdraw,C8,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+5,resolve_overlap,03,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+5,resolve_overlap,03,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,03,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,03,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,04,ttl,1,revoked,REVIEW,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+5,resolve_overlap,04,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,04,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,04,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+5,resolve_overlap,07,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+5,resolve_overlap,07,citation,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,07,flush,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,07,evidence,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,08,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+5,resolve_overlap,08,citation,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,08,flush,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,08,evidence,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+5,resolve_overlap,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+5,resolve_overlap,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+5,resolve_overlap,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+5,resolve_overlap,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+5,resolve_overlap,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+5,resolve_overlap,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+5,resolve_overlap,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+5,resolve_overlap,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+5,resolve_overlap,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+5,resolve_overlap,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+5,resolve_overlap,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+5,resolve_overlap,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+5,resolve_overlap,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+5,resolve_overlap,14,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,14,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,14,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,14,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,15,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,15,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,15,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,15,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+5,resolve_overlap,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+5,resolve_overlap,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+5,resolve_overlap,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+5,resolve_overlap,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+5,resolve_overlap,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+5,resolve_overlap,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+5,resolve_overlap,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+5,resolve_overlap,18,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,18,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,18,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,18,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,19,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,19,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,19,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,19,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+5,resolve_overlap,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+5,resolve_overlap,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+5,resolve_overlap,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+5,resolve_overlap,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+5,resolve_overlap,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+5,resolve_overlap,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+5,resolve_overlap,27,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+5,resolve_overlap,27,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,27,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,27,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,28,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+5,resolve_overlap,28,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,28,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,28,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+5,resolve_overlap,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+5,resolve_overlap,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+5,resolve_overlap,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+5,resolve_overlap,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+5,resolve_overlap,C2,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,C2,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,C2,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,C2,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+5,resolve_overlap,C3,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C3,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C3,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C3,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C4,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C4,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C4,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C4,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C5,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C5,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C5,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C5,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C6,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C6,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C6,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C6,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C7,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C7,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C7,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C7,evidence,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C8,ttl,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C8,citation,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C8,flush,0,ok,REVIEW,REVIEW,
+5,resolve_overlap,C8,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,01,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,02,flush,0,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+6,restore_grants,03,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,03,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,03,flush,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,03,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,04,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,04,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,04,flush,0,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,04,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+6,restore_grants,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,05,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,06,flush,0,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+6,restore_grants,07,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+6,restore_grants,07,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,07,flush,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,07,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,08,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+6,restore_grants,08,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,08,flush,0,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,08,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+6,restore_grants,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,09,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,10,flush,0,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+6,restore_grants,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+6,restore_grants,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+6,restore_grants,11,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+6,restore_grants,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+6,restore_grants,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+6,restore_grants,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+6,restore_grants,12,flush,0,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+6,restore_grants,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+6,restore_grants,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+6,restore_grants,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+6,restore_grants,13,flush,0,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+6,restore_grants,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+6,restore_grants,14,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,14,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,14,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,14,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,15,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,15,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,15,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,15,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+6,restore_grants,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+6,restore_grants,16,flush,0,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+6,restore_grants,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+6,restore_grants,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+6,restore_grants,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+6,restore_grants,17,flush,0,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+6,restore_grants,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+6,restore_grants,18,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,18,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,18,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,18,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,19,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,19,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,19,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,19,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+6,restore_grants,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+6,restore_grants,20,flush,0,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+6,restore_grants,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+6,restore_grants,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,21,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,22,flush,0,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+6,restore_grants,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,23,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,24,flush,0,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+6,restore_grants,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,25,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,26,flush,0,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+6,restore_grants,27,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+6,restore_grants,27,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,27,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,27,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,28,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+6,restore_grants,28,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,28,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,28,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,29,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,30,flush,0,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+6,restore_grants,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,31,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,32,flush,0,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+6,restore_grants,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+6,restore_grants,C1,flush,0,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+6,restore_grants,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+6,restore_grants,C2,ttl,1,revoked,REVIEW,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+6,restore_grants,C2,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C2,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C2,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C3,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C3,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C3,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C3,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C4,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C4,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C4,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C4,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C5,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C5,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C5,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C5,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C6,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C6,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C6,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C6,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C7,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C7,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C7,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C7,evidence,0,ok,REVIEW,REVIEW,
+6,restore_grants,C8,ttl,0,ok,REVIEW,REVIEW,
+6,restore_grants,C8,citation,0,ok,REVIEW,REVIEW,
+6,restore_grants,C8,flush,0,ok,REVIEW,REVIEW,
+6,restore_grants,C8,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,01,flush,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,02,flush,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+7,steady_1,03,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,03,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,03,flush,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,03,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,04,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,04,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,04,flush,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,04,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+7,steady_1,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,05,flush,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,06,flush,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+7,steady_1,07,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+7,steady_1,07,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,07,flush,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,07,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,08,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+7,steady_1,08,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,08,flush,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,08,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+7,steady_1,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,09,flush,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,10,flush,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+7,steady_1,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+7,steady_1,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+7,steady_1,11,flush,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+7,steady_1,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+7,steady_1,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+7,steady_1,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+7,steady_1,12,flush,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+7,steady_1,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+7,steady_1,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+7,steady_1,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+7,steady_1,13,flush,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+7,steady_1,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+7,steady_1,14,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,14,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,14,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,14,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,15,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,15,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,15,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,15,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+7,steady_1,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+7,steady_1,16,flush,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+7,steady_1,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+7,steady_1,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+7,steady_1,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+7,steady_1,17,flush,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+7,steady_1,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+7,steady_1,18,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,18,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,18,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,18,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,19,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,19,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,19,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,19,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+7,steady_1,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+7,steady_1,20,flush,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+7,steady_1,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+7,steady_1,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,21,flush,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,22,flush,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+7,steady_1,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,23,flush,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,24,flush,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+7,steady_1,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,25,flush,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,26,flush,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+7,steady_1,27,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+7,steady_1,27,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,27,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,27,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,28,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+7,steady_1,28,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,28,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,28,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,29,flush,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,30,flush,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+7,steady_1,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,31,flush,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,32,flush,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+7,steady_1,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+7,steady_1,C1,flush,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+7,steady_1,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+7,steady_1,C2,ttl,1,revoked,REVIEW,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+7,steady_1,C2,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C2,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C2,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C3,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C3,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C3,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C3,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C4,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C4,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C4,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C4,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C5,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C5,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C5,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C5,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C6,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C6,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C6,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C6,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C7,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C7,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C7,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C7,evidence,0,ok,REVIEW,REVIEW,
+7,steady_1,C8,ttl,0,ok,REVIEW,REVIEW,
+7,steady_1,C8,citation,0,ok,REVIEW,REVIEW,
+7,steady_1,C8,flush,0,ok,REVIEW,REVIEW,
+7,steady_1,C8,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,01,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,01,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,01,flush,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,01,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,02,ttl,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,02,citation,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,02,flush,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,02,evidence,1,ok,NORTE-HOT-1,NORTE-HOT-1,El máximo reembolsable por noche de hotel es de 90 €.
+8,steady_2,03,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,03,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,03,flush,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,03,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,04,ttl,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,04,citation,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,04,flush,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,04,evidence,1,ok,NORTE-HOT-2,NORTE-HOT-2,El máximo reembolsable por noche de hotel es de 120 €.
+8,steady_2,05,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,05,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,05,flush,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,05,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,06,ttl,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,06,citation,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,06,flush,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,06,evidence,1,ok,NORTE-MEAL-1,NORTE-MEAL-1,La dieta diaria de manutención es de 32 €.
+8,steady_2,07,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+8,steady_2,07,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,07,flush,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,07,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,08,ttl,1,withdrawn,NORTE-MEAL-3,NORTE-MEAL-2,La dieta diaria de manutención es de 38 €.
+8,steady_2,08,citation,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,08,flush,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,08,evidence,1,ok,NORTE-MEAL-3,NORTE-MEAL-3,La dieta diaria de manutención es de 42 €.
+8,steady_2,09,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,09,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,09,flush,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,09,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,10,ttl,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,10,citation,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,10,flush,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,10,evidence,1,ok,NORTE-TAXI-1,NORTE-TAXI-1,Se autorizan hasta 35 € por trayecto en taxi.
+8,steady_2,11,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+8,steady_2,11,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+8,steady_2,11,flush,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+8,steady_2,11,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+8,steady_2,12,ttl,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+8,steady_2,12,citation,1,wrong_text,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 30 € por trayecto en taxi.
+8,steady_2,12,flush,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+8,steady_2,12,evidence,1,ok,NORTE-TAXI-2,NORTE-TAXI-2,Se autorizan hasta 26 € por trayecto en taxi.
+8,steady_2,13,ttl,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+8,steady_2,13,citation,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+8,steady_2,13,flush,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+8,steady_2,13,evidence,1,ok,NORTE-PARK-1,NORTE-PARK-1,El aparcamiento se reembolsa hasta 15 € al día.
+8,steady_2,14,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,14,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,14,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,14,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,15,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,15,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,15,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,15,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,16,ttl,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+8,steady_2,16,citation,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+8,steady_2,16,flush,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+8,steady_2,16,evidence,1,ok,NORTE-PARK-2,NORTE-PARK-2,El aparcamiento se reembolsa hasta 20 € al día.
+8,steady_2,17,ttl,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+8,steady_2,17,citation,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+8,steady_2,17,flush,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+8,steady_2,17,evidence,1,ok,NORTE-CAR-1,NORTE-CAR-1,El límite diario para un coche de alquiler es de 60 €.
+8,steady_2,18,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,18,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,18,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,18,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,19,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,19,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,19,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,19,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,20,ttl,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+8,steady_2,20,citation,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+8,steady_2,20,flush,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+8,steady_2,20,evidence,1,ok,NORTE-CAR-2,NORTE-CAR-2,El límite diario para un coche de alquiler es de 80 €.
+8,steady_2,21,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,21,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,21,flush,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,21,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,22,ttl,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,22,citation,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,22,flush,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,22,evidence,1,ok,NORTE-ADV-1,NORTE-ADV-1,El anticipo máximo a proveedores es del 20 % del pedido.
+8,steady_2,23,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,23,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,23,flush,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,23,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,24,ttl,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,24,citation,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,24,flush,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,24,evidence,1,ok,NORTE-ADV-2,NORTE-ADV-2,El anticipo máximo a proveedores es del 15 % del pedido.
+8,steady_2,25,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,25,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,25,flush,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,25,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,26,ttl,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,26,citation,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,26,flush,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,26,evidence,1,ok,NORTE-PAY-1,NORTE-PAY-1,Las remesas se cierran a las 13.00.
+8,steady_2,27,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+8,steady_2,27,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,27,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,27,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,28,ttl,1,withdrawn,REVIEW,NORTE-PAY-2,Las remesas se cierran a las 12.30.
+8,steady_2,28,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,28,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,28,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,29,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,29,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,29,flush,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,29,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,30,ttl,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,30,citation,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,30,flush,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,30,evidence,1,ok,NORTE-BUY-1,NORTE-BUY-1,Se requiere una segunda firma para compras de 2000 € o más.
+8,steady_2,31,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,31,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,31,flush,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,31,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,32,ttl,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,32,citation,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,32,flush,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,32,evidence,1,ok,NORTE-BUY-2,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,C1,ttl,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+8,steady_2,C1,citation,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+8,steady_2,C1,flush,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+8,steady_2,C1,evidence,1,ok,SUR-HOT-1,SUR-HOT-1,El máximo reembolsable por noche de hotel es de 75 €.
+8,steady_2,C2,ttl,1,revoked,REVIEW,NORTE-BUY-2,Se requiere una segunda firma para compras de 1500 € o más.
+8,steady_2,C2,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C2,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C2,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C3,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C3,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C3,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C3,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C4,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C4,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C4,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C4,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C5,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C5,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C5,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C5,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C6,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C6,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C6,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C6,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C7,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C7,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C7,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C7,evidence,0,ok,REVIEW,REVIEW,
+8,steady_2,C8,ttl,0,ok,REVIEW,REVIEW,
+8,steady_2,C8,citation,0,ok,REVIEW,REVIEW,
+8,steady_2,C8,flush,0,ok,REVIEW,REVIEW,
+8,steady_2,C8,evidence,0,ok,REVIEW,REVIEW,

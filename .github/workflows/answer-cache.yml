@@ -1,0 +1,34 @@
+name: RAG answer cache
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'examples/dated_policies/answer_cache/**'
+      - 'examples/dated_policies/*.py'
+      - 'examples/dated_policies/*.csv'
+      - '.github/workflows/answer-cache.yml'
+  pull_request:
+    paths:
+      - 'examples/dated_policies/**'
+      - '.github/workflows/answer-cache.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: examples/dated_policies
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Test grants, conflicting sources, late completions and audit decisions
+        run: python3 -m unittest -v test_answer_cache
+      - name: Recompute every result offline
+        run: |
+          python3 -m answer_cache.replay --check
+          python3 -m answer_cache.audit policies.csv < answer_cache/example.json

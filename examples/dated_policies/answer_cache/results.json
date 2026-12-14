@@ -1,0 +1,159 @@
+{
+  "60": {
+    "ttl": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 0,
+      "correct_hits": 0,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "citation": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 0,
+      "correct_hits": 0,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "flush": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 0,
+      "correct_hits": 0,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "evidence": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 0,
+      "correct_hits": 0,
+      "errors": 0,
+      "breakdown": {}
+    }
+  },
+  "120": {
+    "ttl": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 111,
+      "correct_hits": 106,
+      "errors": 5,
+      "breakdown": {
+        "ambiguous": 2,
+        "revoked": 3
+      }
+    },
+    "citation": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 108,
+      "correct_hits": 106,
+      "errors": 2,
+      "breakdown": {
+        "ambiguous": 2
+      }
+    },
+    "flush": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 27,
+      "correct_hits": 27,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "evidence": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 106,
+      "correct_hits": 106,
+      "errors": 0,
+      "breakdown": {}
+    }
+  },
+  "300": {
+    "ttl": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 199,
+      "correct_hits": 179,
+      "errors": 20,
+      "breakdown": {
+        "ambiguous": 4,
+        "revoked": 8,
+        "withdrawn": 2,
+        "wrong_text": 6
+      }
+    },
+    "citation": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 189,
+      "correct_hits": 179,
+      "errors": 10,
+      "breakdown": {
+        "ambiguous": 4,
+        "wrong_text": 6
+      }
+    },
+    "flush": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 54,
+      "correct_hits": 54,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "evidence": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 183,
+      "correct_hits": 183,
+      "errors": 0,
+      "breakdown": {}
+    }
+  },
+  "600": {
+    "ttl": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 239,
+      "correct_hits": 190,
+      "errors": 49,
+      "breakdown": {
+        "ambiguous": 4,
+        "revoked": 13,
+        "withdrawn": 18,
+        "wrong_text": 14
+      }
+    },
+    "citation": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 214,
+      "correct_hits": 196,
+      "errors": 18,
+      "breakdown": {
+        "ambiguous": 4,
+        "wrong_text": 14
+      }
+    },
+    "flush": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 54,
+      "correct_hits": 54,
+      "errors": 0,
+      "breakdown": {}
+    },
+    "evidence": {
+      "requests": 360,
+      "answerable": 242,
+      "hits": 208,
+      "correct_hits": 208,
+      "errors": 0,
+      "breakdown": {}
+    }
+  }
+}
