@@ -10,6 +10,10 @@ A travel assistant quotes a €30 taxi limit. Finance corrects the same document
 
 ![Correct and incorrect cached responses over 360 synthetic requests. Expiry alone yielded 190 correct and 49 incorrect hits. Citation checks gave 196 and 18, flushing gave 54 and 0, and verifying current evidence gave 208 and 0.](answer-cache.png)
 
+**[Concurrent updates at handoff](HANDOFF.md)** · [Six policy changes](race.json) · [Receiver](acceptance.py)
+
+The quote can also become invalid between the final check and the write. In a separate test of 161 synthetic handoffs, a conditional insert and one recheck kept all 152 valid quotes and held all 9 obsolete ones. This test ends at a local SQLite receipt.
+
 ## What was measured
 
 Every strategy gets the same 360 requests. The [32 Spanish cases](../cases.csv), [8 controls](../controls.csv), [policies](../policies.csv), permissions and update schedule are **synthetic**. Each round submits the same 40 cases once, at 60-second intervals on a simulated clock. There are 242 answerable requests and 118 that require review. The SQL, in-memory cache and audit CLI run locally. This experiment caches exact extracts, with no free-form model generation. It measures reuse and correctness, without estimating latency, cost savings or model accuracy.
@@ -30,7 +34,8 @@ A hit means a previously stored answer was served. Correctness requires both the
 Use Python 3.12 with SQLite FTS5. Run from `examples/dated_policies`, the parent directory. No packages, network, GPU, external services or model weights are required for these commands.
 
 ```sh
-python3 -m unittest -v test_answer_cache
+python3 -m unittest -v test_answer_cache answer_cache.test_acceptance
+python3 -m answer_cache.race --check
 python3 -m answer_cache.replay --check
 python3 -m answer_cache.replay --out my-new-results
 python3 -m answer_cache.audit policies.csv < answer_cache/example.json

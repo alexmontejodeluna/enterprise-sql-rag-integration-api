@@ -1,0 +1,69 @@
+{
+  "changes": [
+    {
+      "event": "swap_grants",
+      "eligible": 29,
+      "invalidated_cases": [
+        "03",
+        "04"
+      ]
+    },
+    {
+      "event": "edit_in_place",
+      "eligible": 28,
+      "invalidated_cases": [
+        "11",
+        "12"
+      ]
+    },
+    {
+      "event": "overlap",
+      "eligible": 28,
+      "invalidated_cases": [
+        "07",
+        "08"
+      ]
+    },
+    {
+      "event": "withdraw",
+      "eligible": 26,
+      "invalidated_cases": [
+        "27",
+        "28"
+      ]
+    },
+    {
+      "event": "resolve_overlap",
+      "eligible": 24,
+      "invalidated_cases": []
+    },
+    {
+      "event": "restore_grants",
+      "eligible": 26,
+      "invalidated_cases": [
+        "C2"
+      ]
+    }
+  ],
+  "per_strategy": 161,
+  "results": {
+    "split": {
+      "valid_accepted": 152,
+      "stale_accepted": 9,
+      "valid_held": 0,
+      "stale_held": 0
+    },
+    "reject_change": {
+      "valid_accepted": 0,
+      "stale_accepted": 0,
+      "valid_held": 152,
+      "stale_held": 9
+    },
+    "recheck": {
+      "valid_accepted": 152,
+      "stale_accepted": 0,
+      "valid_held": 0,
+      "stale_held": 9
+    }
+  }
+}

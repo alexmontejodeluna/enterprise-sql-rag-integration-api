@@ -27,8 +27,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Test grants, conflicting sources, late completions and audit decisions
-        run: python3 -m unittest -v test_answer_cache
+        run: python3 -m unittest -v test_answer_cache answer_cache.test_acceptance
       - name: Recompute every result offline
         run: |
           python3 -m answer_cache.replay --check
+          python3 -m answer_cache.race --check
           python3 -m answer_cache.audit policies.csv < answer_cache/example.json
