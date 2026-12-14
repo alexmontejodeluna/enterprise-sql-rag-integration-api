@@ -1,5 +1,9 @@
 # Enterprise SQL + RAG Integration API (`enterprise-sql-rag-integration-api`)
 
+**[Can a RAG cache outlive a permission?](examples/dated_policies/answer_cache)** · [Tests and offline replay](https://github.com/alexmontejodeluna/enterprise-sql-rag-integration-api/actions/runs/49320194625)
+
+On 360 synthetic requests, an expiry-only cache served 49 incorrect answers, including 13 after access was revoked. Checking the current evidence before reuse yielded 208 correct cache hits with zero observed errors. Flushing on every change yielded 54 correct hits and zero errors. The experiment includes a local JSON audit command and a test for revocation during generation.
+
 **[Try the interactive policy demo](https://htmlpreview.github.io/?https://raw.githubusercontent.com/alexmontejodeluna/enterprise-sql-rag-integration-api/d50ca35a796565441c198903855704bd7c9696e6/examples/dated_policies/demo.html)** · [Code, data and results](examples/dated_policies) · [Paired evaluation](examples/dated_policies/order.json)
 
 Should a hotel stay be reimbursed up to €90 or €120? Change the transaction date or the caller’s role. In 32 synthetic cases the SQL filter returned 28 exact citations and held four ambiguous or uncovered cases for review.
